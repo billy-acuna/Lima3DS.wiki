@@ -1,4 +1,4 @@
 plilec fcukin biket, me!1!!11111!!11!!!!!!!!!!!!1111!!
-[Llma3ds is just a renamed Lima3ds](https://drive.google.com/file/d/0B37QNhLpPu69bnIwbWFaUzFPSnc/view?usp=drivesdk)
+[DOWNLOAD LINK!1!1!1!1!1](https://github.com/pokecraft98/Llama3DS/releases/tag/42.0)
 ![](https://i.imgur.com/5BFw4nS.png)
 Liama is god. we need to pray.
